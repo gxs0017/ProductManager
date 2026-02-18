@@ -14,7 +14,7 @@ public class ProductManager {
         System.out.println("Hello World!");
     }
     
-    
+    // calculates discount 
  public void calculateDiscount() { 
     System.out.println("method new by guransh");
 }
